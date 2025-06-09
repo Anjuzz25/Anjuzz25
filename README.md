@@ -1,9 +1,9 @@
-- 👋 Hi, I’m @Anjuzz25
-- 👀 I’m interested in artificial intelligence and machine learning.
-- 🌱 I’m currently a first year btech student
+- 👋 Hi, I’m Anjana s
+- 👀 I’m interested in artificial intelligence and machine learning as well as Deep learning
+- 🌱 I’m currently a third year btech student
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
-- 😄 Pronouns: ...
+- 😄 Pronouns: she
 - ⚡ Fun fact: ...
 
 <!---
