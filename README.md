@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Anjana s
 - 👀 I’m interested in artificial intelligence and machine learning as well as Deep learning
-- 🌱 I’m currently a third year btech student
+- 🌱 I’m currently a final year btech student
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 - 😄 Pronouns: she
