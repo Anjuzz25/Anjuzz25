@@ -94,8 +94,8 @@ A text classification project that identifies potentially deceptive product revi
 I'm interested in connecting with people working in AI/ML, NLP, research, educational technology and emerging intelligent systems.
 
 - GitHub: [Anjuzz25](https://github.com/Anjuzz25)
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/anjana-s-b0b7a6281?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: anjanasunil1909@gmail.com
 
 ---
 
